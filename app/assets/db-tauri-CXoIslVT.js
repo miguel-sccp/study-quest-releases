@@ -1,0 +1,1 @@
+import{invoke as e}from"./core-CJBS1g-t.js";var t=class{async execute(t,n=[]){return{changes:await e(`db_execute`,{sql:t,params:n})}}select(t,n=[]){return e(`db_select`,{sql:t,params:n})}async batch(t){await e(`db_batch`,{statements:t.map(e=>({sql:e.sql,params:e.params??[]}))})}};export{t as TauriDriver};
