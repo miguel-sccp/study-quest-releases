@@ -1,0 +1,1 @@
+export{QuickJSAsyncWASMModule}from"./dist-BaZBTGft.js";
