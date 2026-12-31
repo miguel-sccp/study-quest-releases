@@ -1,0 +1,1 @@
+export{QuickJSAsyncWASMModule}from"./dist-C15dOevJ.js";
